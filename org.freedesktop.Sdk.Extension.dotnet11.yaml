@@ -14,8 +14,8 @@ modules:
       - ln -s /usr/lib/sdk/dotnet11/lib/dotnet /usr/lib/sdk/dotnet11/bin/dotnet
     sources:
       - type: archive
-        url: https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.100/dotnet-sdk-11.0.100-linux-x64.tar.gz
-        sha256: 6fdb8822f47ccdba28f507dcd5d92e632d5b99cd27908d6838f0cc575be33baf
+        url: https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-linux-x64.tar.gz
+        sha256: 1cd08a89c9ec94222d3f2fdcc20afa744e1350c3d1f05f491eb294b3a6ccaef4
         only-arches: [x86_64]
         x-checker-data:
           type: html
@@ -24,8 +24,8 @@ modules:
           url-template: https://builds.dotnet.microsoft.com/dotnet/Sdk/$version/dotnet-sdk-$version-linux-x64.tar.gz
 
       - type: archive
-        url: https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.100/dotnet-sdk-11.0.100-linux-arm64.tar.gz
-        sha256: 699951697c76af6ba714fbbe9b45372d1f189d00f303a67ba2e90d53acf630b2
+        url: https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-linux-arm64.tar.gz
+        sha256: 494a1a10199b0830bdad25655e14cffcb173b324571e3651498a50a2d91eb690
         only-arches: [aarch64]
         x-checker-data:
           type: html
@@ -40,8 +40,8 @@ modules:
       - cp * /usr/lib/sdk/dotnet11/nuget/packages
     sources:
       - type: file
-        url: https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-x64/11.0.0/microsoft.aspnetcore.app.runtime.linux-x64.11.0.0.nupkg
-        sha512: ec6ed1b5be30b1acf04abe10f173b0c1f8df48f470da277685c2821aee7cb6e6ad21748c56a15b6c9a857e6758e0aba066048a644ccaeaad09ff82e3ee463814
+        url: https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-x64/11.0.1/microsoft.aspnetcore.app.runtime.linux-x64.11.0.1.nupkg
+        sha512: 9ad45fefc1ca9971a6fa19ab3478c51e9520a96b568b5a5e8280be207f028f96d7dd5a72343505b71a5b230baa4388954060b051ae4d47572fee5262c851ac20
         only-arches: [x86_64]
         x-checker-data:
           type: html
@@ -50,8 +50,8 @@ modules:
           url-template: https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-x64/$version/microsoft.aspnetcore.app.runtime.linux-x64.$version.nupkg
 
       - type: file
-        url: https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-x64/11.0.0/microsoft.netcore.app.runtime.linux-x64.11.0.0.nupkg
-        sha512: f76bc258a41b896f53d90802453c221d51e9c69bfc7c300e8824549e53bd4242e1776a1618a26df7384737899b77b025fd6981c03fad17426df14c7939fa31ee
+        url: https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-x64/11.0.1/microsoft.netcore.app.runtime.linux-x64.11.0.1.nupkg
+        sha512: f2ecce7f2e36482249dfa98da8228d57c83269fecfce2fc87e702620a6987d39e96ecc3fde2e63d974d7ff13b6f00e7bc64b8aadde0be626274741002c9e2d32
         only-arches: [x86_64]
         x-checker-data:
           type: html
@@ -60,8 +60,8 @@ modules:
           url-template: https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-x64/$version/microsoft.netcore.app.runtime.linux-x64.$version.nupkg
 
       - type: file
-        url: https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.crossgen2.linux-x64/11.0.0/microsoft.netcore.app.crossgen2.linux-x64.11.0.0.nupkg
-        sha512: 43e51d382dd682d58161019ea99bd79cad7295e5af8d4013c0ee1d6788decaf66c3bba3432db851202c6ed9938470a62bf6914fc783a286e094591cd4eb4331a
+        url: https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.crossgen2.linux-x64/11.0.1/microsoft.netcore.app.crossgen2.linux-x64.11.0.1.nupkg
+        sha512: 916143b4d01b645150ab3a3105f19db06b6ec7ad6854999c29f11b3b849b58e25d1f03ed5e00346d848a45a20c050df5070f908cf4c4eed92fa7b427d88c2198
         only-arches: [x86_64]
         x-checker-data:
           type: html
@@ -70,8 +70,8 @@ modules:
           url-template: https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.crossgen2.linux-x64/$version/microsoft.netcore.app.crossgen2.linux-x64.$version.nupkg
 
       - type: file
-        url: https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-arm64/11.0.0/microsoft.aspnetcore.app.runtime.linux-arm64.11.0.0.nupkg
-        sha512: 57755bb1b0197035b0c862b51f0af342a03a39bae85c3947bab3d8ce9bc42c0e7d76b1dfe053eff57b81bb97d97610623299bf0954656529cb7958dd9e9799d9
+        url: https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-arm64/11.0.1/microsoft.aspnetcore.app.runtime.linux-arm64.11.0.1.nupkg
+        sha512: 43860bfdf477c23feb93a08b0b5d7ac21188d997f500958c88b168cc34de3051282f2c6d0fb12aa7c65c53fc77807298983cb7a3498a15033bf412ad362b513e
         only-arches: [aarch64]
         x-checker-data:
           type: html
@@ -80,8 +80,8 @@ modules:
           url-template: https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-arm64/$version/microsoft.aspnetcore.app.runtime.linux-arm64.$version.nupkg
 
       - type: file
-        url: https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-arm64/11.0.0/microsoft.netcore.app.runtime.linux-arm64.11.0.0.nupkg
-        sha512: 953557d82339eef7f00cbb38f504a3991cda94f5a68a52aa89af5fd014cc1cf9e3f682688190b4d732706a3a4f2709c45001502760718f30359f8f90012a70e3
+        url: https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-arm64/11.0.1/microsoft.netcore.app.runtime.linux-arm64.11.0.1.nupkg
+        sha512: 233797c77aeae959812096ae8a3aa6f4938165ac75a9e064b417d17a3fc9345472bc2ead72b8d440c0e066aad199eade420b88026901837a467ee164bae472b8
         only-arches: [aarch64]
         x-checker-data:
           type: html
@@ -90,8 +90,8 @@ modules:
           url-template: https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-arm64/$version/microsoft.netcore.app.runtime.linux-arm64.$version.nupkg
 
       - type: file
-        url: https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.crossgen2.linux-arm64/11.0.0/microsoft.netcore.app.crossgen2.linux-arm64.11.0.0.nupkg
-        sha512: 3660d7b62a05985ffc5db087fe34eda17f2f1a86b83f0eb4be6a9fb141c5f64899d1e4bcf2839a8c325c2ff4fe198d4d15462a665ccfe2fd5eb873b9130f5615
+        url: https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.crossgen2.linux-arm64/11.0.1/microsoft.netcore.app.crossgen2.linux-arm64.11.0.1.nupkg
+        sha512: 87b1ef6b05e2ec8eefeef2874b1bd221ab5b12851f4d322778998c25c1cc32c5d7614f1d80dc1c7786c1eb7d9c7b923e44ade09a3dc9234e9ed4440ee96bf0ac
         only-arches: [aarch64]
         x-checker-data:
           type: html
@@ -100,8 +100,8 @@ modules:
           url-template: https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.crossgen2.linux-arm64/$version/microsoft.netcore.app.crossgen2.linux-arm64.$version.nupkg
 
       - type: file
-        url: https://api.nuget.org/v3-flatcontainer/microsoft.net.illink.tasks/11.0.0/microsoft.net.illink.tasks.11.0.0.nupkg
-        sha512: 4643c51f1823ce83e13a77bdba31cb8c68f53e7c6d59351bba7b463c0d2d469e265f3bd36a658da8ee61e49523d8598fb0f5a58fbdf06392415155ad5a2d77fc
+        url: https://api.nuget.org/v3-flatcontainer/microsoft.net.illink.tasks/11.0.1/microsoft.net.illink.tasks.11.0.1.nupkg
+        sha512: f5349301779dd0b15cd0c6470469fbb3cc8b7676e99fe3caa36b96dc07f38dfb197507dc11552cbd01c1b1e794f7db8e44db741d02d426dc88c86e65d84f489a
         x-checker-data:
           type: html
           url: https://dotnetcli.blob.core.windows.net/dotnet/aspnetcore/Runtime/11.0/latest.version
